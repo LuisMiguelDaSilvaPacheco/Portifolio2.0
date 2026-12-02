@@ -7,41 +7,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <style>
+        .ajusteScroll{
+            scroll-margin-top: 88px;
+        }
+    </style>
 </head>
 
-<body>
-    <header>
-        <!-- <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-            <div class="container">
-                <a href="#top" class="navbar-brand"><span>Luís Miguel 2.0</span></a>
-                <button class="navbar-toggler" data-ds-toggle="collapse" data-ds-target="#menu">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="menu">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item">
-                            <a href="#" class="nav-link">Inicio</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="#" class="nav-link">O que eu fiz?</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="#" class="nav-link">Sobre mim</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="#" class="nav-link">Contato</a>
-                        </li>
-                        <li class="nav-item ps-5 ms-5">
-                            <a href="#" class="btn bg-gradient btn-dark">Projetos</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav> -->
 
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-4 sticky-top">
+<body>
+    <header class="sticky-top">
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-4">
             <div class="container">
-                <a class="navbar-brand" href="#">Luís Miguel 2.0</a>
+                <a class="navbar-brand fw-bold" href="#">Luís Miguel 2.0</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
                     aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
@@ -49,13 +28,13 @@
                 <div class="collapse navbar-collapse" id="menu">
                     <ul class="navbar-nav ms-auto">
                         <li class="nav-item">
-                            <a href="#" class="nav-link">Inicio</a>
+                            <a href="#estatisticas" class="nav-link">Inicio</a>
                         </li>
                         <li class="nav-item">
-                            <a href="#" class="nav-link">O que eu fiz?</a>
+                            <a href="#projetos" class="nav-link">O que eu fiz?</a>
                         </li>
                         <li class="nav-item">
-                            <a href="#" class="nav-link">Sobre mim</a>
+                            <a href="#sobreMim" class="nav-link">Sobre mim</a>
                         </li>
                         <li class="nav-item">
                             <a href="#" class="nav-link">Contato</a>
@@ -67,7 +46,7 @@
                 </div>
             </div>
         </nav>
-
+    </header>
         <!-- Seção do herói -->
 
         <section class="bg-dark text-light">
@@ -85,31 +64,44 @@
                         </div>
                     </div>
                     <div class="col-lg-7">
-                        <img src="https://github.com/desenWeb-2026/portifolio2.0/blob/main/heroes.png?raw=true"
+                        <img src="https://github.com/LuisMiguelDaSilvaPacheco/Aleatorio/blob/main/imagens/Tr%C3%AAs%20Vers%C3%B5es%2C%20Um%20Estilo%20Tech.png?raw=true"
                             alt="Foto temporaria" class="img-fluid">
                     </div>
                 </div>
             </div>
         </section>
-    </header>
+    
 
 
 
     <main>
         <!-- Seção de estatisticas -->
-        <section class="py-5">
+        <section id="estatisticas" class="py-5 ajusteScroll">
             <div class="container">
                 <div class="row text-center g-4">
                     <div class="col-6 col-md-3">
-                        <h2 class="display-5 fw-bold text-primary">8+</h2>
-                        <p>Tecnologias exploradas</p>
+                        <h2 class="display-5 fw-bold text-primary">5+</h2>
+                        <p>Projetos acadêmicos</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h2 class="display-5 fw-bold text-primary">16+</h2>
+                        <p>Anos de idade</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h2 class="display-5 fw-bold text-primary">4+</h2>
+                        <p>Meses de estágio</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h2 class="display-5 fw-bold text-primary">0</h2>
+                        <p>Namoradas</p>
                     </div>
                 </div>
             </div>
         </section>
+        
 
         <!-- Projetos  -->
-        <section class="py-5">
+        <section id="projetos" class="py-5">
             <div class="container">
                 <div class="text-center">
                     <h2 class="display-5 fw-bold">O que eu desenvolvi</h2>
@@ -121,14 +113,65 @@
                 <div class="row">
                     <div class="col-md-6 col-lg-4">
                         <div class="card">
-                            <img src="" class="card-img-top" alt="...">
+                            <img src="http://opengraph.githubassets.com/1/LuisMiguelDaSilvaPacheco/ParqueTec" class="card-img-top" alt="...">
                             <div class="card-body">
-                                <h5 class="card-title">Card title</h5>
-                                <p class="card-text">Some quick example text to build on the card title and make up the
-                                    bulk of the card’s content.</p>
-                                <a href="#" class="btn btn-primary">Go somewhere</a>
+                                <span class="badge rounded-pill text-bg-primary mb-3">Projeto solo</span>
+                                <h5 class="card-title">Parquetec</h5>
+                                <p class="card-text">Site criado com o intuitos educativos, não sendo vinculado de maneira alguma aos verdadeiros donos.</p>
+                                <div class="d-flex gap-3">
+                                    <a href="https://luismigueldasilvapacheco.github.io/ParqueTec/" class="btn btn-primary flex-fill">Ver projeto</a>
+                                    <a href="https://github.com/LuisMiguelDaSilvaPacheco/ParqueTec" class="btn btn-outline-dark flex-fill">Github</a>
+                                </div>
+                            </div>
+                        </div>  
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card">
+                            <img src="http://opengraph.githubassets.com/1//6lockFentanyl/pokedex" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <span class="badge rounded-pill text-bg-primary mb-3">Projeto dupla</span>
+                                <h5 class="card-title">Pokédex</h5>
+                                <p class="card-text">Site que recria a famosa Pokédex, utilizando da PokéAPI.</p>
+                                <div class="d-flex gap-3">
+                                    <a href="https://6lockfentanyl.github.io/pokedex/" class="btn btn-primary flex-fill">Ver projeto</a>
+                                    <a href="https://github.com/6lockFentanyl/pokedex" class="btn btn-outline-dark flex-fill">Github</a>
+                                </div>
                             </div>
                         </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card">
+                            <img src="http://opengraph.githubassets.com/1/ArthurResearch/trabalho-politico" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <span class="badge rounded-pill text-bg-primary mb-3">Projeto trio</span>
+                                <h5 class="card-title">Sun Tzu</h5>
+                                <p class="card-text">Site criado para um político fictício, tendo como político Sun Tzu.</p>
+                                <div class="d-flex gap-3">
+                                    <a href="https://arthurresearch.github.io/trabalho-politico/" class="btn btn-primary flex-fill">Ver projeto</a>
+                                    <a href="https://github.com/ArthurResearch/trabalho-politico" class="btn btn-outline-dark flex-fill">Github</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre mim -->
+
+        <section id="sobreMim" class="py-5">
+            <div class="container">
+                <div class="row align-items-center ">
+                    <div class="col-lg-6">
+                        <img src="minha foto" alt="..." class="img-fluid rounded-4 shadow">
+                    </div>
+                    <div class="col-lf-5">
+                        <h2 class="display-5 fw-bold">Estudante. Esforçado. Dedicado. Programando meu caminho!</h2>
+                        <p class="text-secondary">Sou estudante do curso Técnico em Desenvolvimento de Sistemas</p>
+                        <p class="text-secondary">Os projetos aqui foram feitos do zero. Não são perfeitos mas representam minha evolução!</p>
+                        <a href="" class="btn btn-primary mt-3">Ver os projetos</a>
+                        
                     </div>
                 </div>
             </div>
@@ -136,8 +179,13 @@
     </main>
 
 
-    <footer>
-
+    <!-- Rodapé -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <marquee behavior="scroll" direction="left">
+                <span>Obrigado por visitar meu site!</span>
+            </marquee>
+        </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
